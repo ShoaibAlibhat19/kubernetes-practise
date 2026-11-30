@@ -17,7 +17,7 @@ spec:
       terminationGracePeriodSeconds: 30
       containers:
         - name: nginx-container
-          image: nginx:1.28
+          image: nginx:1.27
           imagePullPolicy: Always
           ports:
             - containerPort: 80
